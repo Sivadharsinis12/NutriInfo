@@ -1,0 +1,12 @@
+[
+  { "name": "Greek Yogurt", "calories": 120, "protein": 10, "carbs": 6, "fat": 4 },
+  { "name": "Apple", "calories": 95, "protein": 0.5, "carbs": 25, "fat": 0.3 },
+  { "name": "Grilled Chicken", "calories": 220, "protein": 35, "carbs": 0, "fat": 5 },
+  { "name": "Rice", "calories": 200, "protein": 4, "carbs": 45, "fat": 1 },
+  { "name": "Avocado Toast", "calories": 250, "protein": 8, "carbs": 30, "fat": 12 },
+  { "name": "Coffee", "calories": 5, "protein": 0, "carbs": 1, "fat": 0 },
+  { "name": "Scrambled Eggs", "calories": 140, "protein": 10, "carbs": 2, "fat": 10 },
+  { "name": "Quinoa", "calories": 220, "protein": 8, "carbs": 40, "fat": 4 },
+  { "name": "Grilled Salmon", "calories": 250, "protein": 30, "carbs": 0, "fat": 15 },
+  { "name": "Sweet Potato", "calories": 100, "protein": 2, "carbs": 20, "fat": 0 }
+]
